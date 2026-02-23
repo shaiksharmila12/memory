@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+.timeline {
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.memory {
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.memory img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.memory .text {
+    padding: 20px;
+}
+
+.memory h2 {
+    margin-top: 0;
+    color: #e91e63;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
